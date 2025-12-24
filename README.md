@@ -1,16 +1,26 @@
-# finance_tracker
+# Finance Tracker – Flutter Android App
 
-A new Flutter project.
+## Description
+A Flutter-based Android application that helps users track income and expenses,
+categorize transactions, and analyze spending habits using charts and summaries.
 
-## Getting Started
+## Features
+- Add income and expense entries
+- Category-wise expense tracking
+- Monthly and yearly summaries
+- Visual charts (pie/bar)
+- User-friendly Flutter UI
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+- Flutter (Dart)
+- SQLite 
+- Android SDK
 
-A few resources to get you started if this is your first Flutter project:
+## How to Run
+1. Clone the repository
+2. Run `flutter pub get`
+3. Connect an Android device or emulator
+4. Run `flutter run`
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+Your Name
